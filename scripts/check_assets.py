@@ -12,7 +12,7 @@ URL_PATTERN = re.compile(r"https?://[^\s\"'<>)]+", re.IGNORECASE)
 BANNER_MAX_BYTES = 40 * 1024
 DIVIDER_MAX_BYTES = 2 * 1024
 METRICS_MAX_BYTES = 150 * 1024
-TOTAL_NON_METRICS_MAX_BYTES = 300 * 1024
+TOTAL_NON_METRICS_MAX_BYTES = 700 * 1024
 
 
 def budget_for(name: str) -> int | None:

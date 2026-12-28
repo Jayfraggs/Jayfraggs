@@ -27,6 +27,8 @@
   <img alt="01 Featured Projects — Selected tools, MCP servers, and applied-ML builds" src="assets/sec-projects-light.svg" width="100%">
 </picture>
 
+<a href="https://github.com/Jayfraggs/caliper"><img alt="caliper hand-drawn engineering sketch banner" src="assets/repo-banners/caliper.jpg" width="100%"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-caliper-dark.svg">
   <img alt="caliper — Helps AI coding agents profile, benchmark, and speed up slow code with real measurements." src="assets/card-caliper-light.svg" width="100%">
@@ -36,6 +38,10 @@
   <img alt="caliper stars" src="https://img.shields.io/github/stars/Jayfraggs/caliper?style=flat-square&labelColor=161B22&color=3DDC97">
   <img alt="caliper watchers" src="https://img.shields.io/github/watchers/Jayfraggs/caliper?style=flat-square&labelColor=161B22&color=3DDC97">
 </p>
+
+<br>
+
+<a href="https://github.com/Jayfraggs/obsidian-mcp"><img alt="obsidian-mcp hand-drawn engineering sketch banner" src="assets/repo-banners/obsidian-mcp.jpg" width="100%"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-obsidian-mcp-dark.svg">
@@ -47,6 +53,10 @@
   <img alt="obsidian-mcp watchers" src="https://img.shields.io/github/watchers/Jayfraggs/obsidian-mcp?style=flat-square&labelColor=161B22&color=BC8CFF">
 </p>
 
+<br>
+
+<a href="https://github.com/Jayfraggs/obsidian-link-exploder-main"><img alt="obsidian-link-exploder-main visual canvas banner" src="assets/repo-banners/obsidian-link-exploder-main.jpg" width="100%"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-obsidian-link-exploder-main-dark.svg">
   <img alt="obsidian-link-exploder-main — Turns an Obsidian note's links into a visual canvas with folder groups, filters, and layouts." src="assets/card-obsidian-link-exploder-main-light.svg" width="100%">
@@ -56,6 +66,10 @@
   <img alt="obsidian-link-exploder-main stars" src="https://img.shields.io/github/stars/Jayfraggs/obsidian-link-exploder-main?style=flat-square&labelColor=161B22&color=8C9EFF">
   <img alt="obsidian-link-exploder-main watchers" src="https://img.shields.io/github/watchers/Jayfraggs/obsidian-link-exploder-main?style=flat-square&labelColor=161B22&color=8C9EFF">
 </p>
+
+<br>
+
+<a href="https://github.com/Jayfraggs/md2site"><img alt="md2site hand-drawn engineering sketch banner" src="assets/repo-banners/md2site.jpg" width="100%"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-md2site-dark.svg">
@@ -67,6 +81,10 @@
   <img alt="md2site watchers" src="https://img.shields.io/github/watchers/Jayfraggs/md2site?style=flat-square&labelColor=161B22&color=58A6FF">
 </p>
 
+<br>
+
+<a href="https://github.com/Jayfraggs/shanefaux-framework"><img alt="shanefaux-framework hand-drawn engineering sketch banner" src="assets/repo-banners/shanefaux-framework.jpg" width="100%"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-shanefaux-framework-dark.svg">
   <img alt="shanefaux-framework — Fact-checks viral photo and video claims using geometry, physics, forensics, and vision ML." src="assets/card-shanefaux-framework-light.svg" width="100%">
@@ -77,6 +95,10 @@
   <img alt="shanefaux-framework watchers" src="https://img.shields.io/github/watchers/Jayfraggs/shanefaux-framework?style=flat-square&labelColor=161B22&color=FF7B72">
 </p>
 
+<br>
+
+<a href="https://github.com/Jayfraggs/Moises-without-the-noises"><img alt="Moises without the Noises stem separation banner" src="assets/repo-banners/Moises-without-the-noises.jpg" width="100%"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-Moises-without-the-noises-dark.svg">
   <img alt="Moises-without-the-noises — Splits songs into vocals, drums, bass, and instruments so musicians can loop and practice." src="assets/card-Moises-without-the-noises-light.svg" width="100%">
@@ -86,6 +108,10 @@
   <img alt="Moises-without-the-noises stars" src="https://img.shields.io/github/stars/Jayfraggs/Moises-without-the-noises?style=flat-square&labelColor=161B22&color=E3B341">
   <img alt="Moises-without-the-noises watchers" src="https://img.shields.io/github/watchers/Jayfraggs/Moises-without-the-noises?style=flat-square&labelColor=161B22&color=E3B341">
 </p>
+
+<br>
+
+<a href="https://github.com/Jayfraggs/stepsolver"><img alt="stepsolver hand-drawn engineering sketch banner" src="assets/repo-banners/stepsolver.jpg" width="100%"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-stepsolver-dark.svg">
