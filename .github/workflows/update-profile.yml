@@ -62,4 +62,5 @@ jobs:
           fi
 
       - name: Publish stats SVGs to output branch
-        run: bash scripts/publish_output.sh build "chore(output): refresh stats SVGs"
+        run: |
+          bash scripts/publish_output.sh build "chore(output): refresh stats SVGs"

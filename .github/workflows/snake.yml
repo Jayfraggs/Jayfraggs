@@ -32,4 +32,5 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#3DDC97&color_dots=#161b22,#0e4429,#006d32,#26a641,#3DDC97
 
       - name: Publish snake SVGs to output branch
-        run: bash scripts/publish_output.sh dist "chore(output): refresh contribution snake"
+        run: |
+          bash scripts/publish_output.sh dist "chore(output): refresh contribution snake"

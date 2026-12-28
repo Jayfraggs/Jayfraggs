@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 144" width="1200" height="144" role="img" aria-label="Moises-without-the-noises — Splits songs into vocals, drums, bass, and instruments so musicians can loop and practice. (4/6-stem sep)">
+  <title>Moises-without-the-noises</title>
+  <rect x="0.5" y="0.5" width="1199" height="143" rx="12" fill="#131922" stroke="#30363D" stroke-width="1"/>
+  <rect x="0" y="18" width="4" height="108" rx="2" fill="#E3B341"/>
+
+  <!-- Category & status pills -->
+  <rect x="32" y="18" width="112" height="22" rx="11" fill="#2D230E" stroke="#E3B341" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="88.0" y="33" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:10.5px;font-weight:700;letter-spacing:0.06em;fill:#E3B341;">AUDIO ML</text>
+
+  <rect x="154" y="18" width="92" height="22" rx="11" fill="#1C2430" stroke="#21262D" stroke-width="1"/>
+  <text x="200.0" y="33" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:10.5px;fill:#8B949E;">unreleased</text>
+
+  <!-- Repo name & description -->
+  <text x="32" y="68" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:24px;font-weight:700;fill:#E6EDF3;">Moises-without-the-noises</text>
+  <text x="32" y="92" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:15.5px;fill:#8B949E;">Splits songs into vocals, drums, bass, and instruments so musicians can loop and practice.</text>
+
+  <!-- Chips -->
+  <rect x="32" y="102" width="65" height="24" rx="12" fill="#1C2430" stroke="#21262D" stroke-width="1"/><text x="64.6" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#8B949E;">Demucs</text><rect x="105" y="102" width="72" height="24" rx="12" fill="#1C2430" stroke="#21262D" stroke-width="1"/><text x="141.4" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#8B949E;">Whisper</text><rect x="186" y="102" width="72" height="24" rx="12" fill="#1C2430" stroke="#21262D" stroke-width="1"/><text x="221.8" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#8B949E;">FastAPI</text><rect x="266" y="102" width="166" height="24" rx="12" fill="#1C2430" stroke="#21262D" stroke-width="1"/><text x="349.0" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#8B949E;">Web Audio · Electron</text>
+
+  <!-- Right metric panel -->
+  <line x1="900" y1="22" x2="900" y2="122" stroke="#21262D" stroke-width="1"/>
+  <circle cx="932" cy="40" r="5" fill="#3572A5"/>
+  <text x="945" y="44" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:12px;font-weight:600;fill:#8B949E;">Python</text>
+  <text x="926" y="84" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:24px;font-weight:700;fill:#E3B341;">4/6-stem sep</text>
+  <text x="926" y="110" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:12.5px;fill:#8B949E;">htdemucs · 299 test funcs</text>
+</svg>

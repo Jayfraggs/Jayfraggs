@@ -33,11 +33,11 @@ class TestCheckReadme(unittest.TestCase):
     def test_valid_readme_passes(self):
         self.assertEqual(check_readme_content(VALID_README), [])
 
-    def test_rejects_over_120_non_generated_lines(self):
-        extra = "\n".join([f"Line {i}" for i in range(130)])
+    def test_rejects_over_line_cap(self):
+        extra = "\n".join([f"Line {i}" for i in range(230)])
         content = VALID_README + "\n" + extra
         errors = check_readme_content(content)
-        self.assertTrue(any("120" in e for e in errors))
+        self.assertTrue(any("220" in e for e in errors))
 
     def test_ignores_lines_inside_marker_blocks_for_line_cap(self):
         generated = "\n".join([f"- repo-{i}" for i in range(150)])

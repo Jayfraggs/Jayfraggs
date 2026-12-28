@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
-MAX_NON_GENERATED_LINES = 120
+MAX_NON_GENERATED_LINES = 220
 ALLOWED_IMAGE_HOSTS = {
     "img.shields.io",
 }

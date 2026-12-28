@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 144" width="1200" height="144" role="img" aria-label="md2site — Turns a folder of Markdown files into an offline-ready docs website and catches broken links. (581 test funcs)">
+  <title>md2site</title>
+  <rect x="0.5" y="0.5" width="1199" height="143" rx="12" fill="#131922" stroke="#30363D" stroke-width="1"/>
+  <rect x="0" y="18" width="4" height="108" rx="2" fill="#58A6FF"/>
+
+  <!-- Category & status pills -->
+  <rect x="32" y="18" width="122" height="22" rx="11" fill="#122136" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="93.0" y="33" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:10.5px;font-weight:700;letter-spacing:0.06em;fill:#58A6FF;">CLI COMPILER</text>
+
+  <rect x="164" y="18" width="113" height="22" rx="11" fill="#1C2430" stroke="#21262D" stroke-width="1"/>
+  <text x="220.5" y="33" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:10.5px;fill:#8B949E;">v1.0.0 · PyPI</text>
+
+  <!-- Repo name & description -->
+  <text x="32" y="68" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:24px;font-weight:700;fill:#E6EDF3;">md2site</text>
+  <text x="32" y="92" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:15.5px;fill:#8B949E;">Turns a folder of Markdown files into an offline-ready docs website and catches broken links.</text>
+
+  <!-- Chips -->
+  <rect x="32" y="102" width="123" height="24" rx="12" fill="#1C2430" stroke="#21262D" stroke-width="1"/><text x="93.4" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#8B949E;">markdown-it-py</text><rect x="163" y="102" width="65" height="24" rx="12" fill="#1C2430" stroke="#21262D" stroke-width="1"/><text x="195.4" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#8B949E;">Jinja2</text><rect x="236" y="102" width="80" height="24" rx="12" fill="#1C2430" stroke="#21262D" stroke-width="1"/><text x="275.8" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#8B949E;">Watchdog</text><rect x="324" y="102" width="108" height="24" rx="12" fill="#1C2430" stroke="#21262D" stroke-width="1"/><text x="377.8" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#8B949E;">GitHub Pages</text>
+
+  <!-- Right metric panel -->
+  <line x1="900" y1="22" x2="900" y2="122" stroke="#21262D" stroke-width="1"/>
+  <circle cx="932" cy="40" r="5" fill="#3572A5"/>
+  <text x="945" y="44" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:12px;font-weight:600;fill:#8B949E;">Python</text>
+  <text x="926" y="84" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:24px;font-weight:700;fill:#58A6FF;">581 test funcs</text>
+  <text x="926" y="110" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:12.5px;fill:#8B949E;">93 test files · 5 CI workflows</text>
+</svg>

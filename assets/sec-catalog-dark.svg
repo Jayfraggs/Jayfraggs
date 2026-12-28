@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="OPEN-SOURCE CATALOG — Auto-synced repository count, stats, and recent updates">
+  <title>OPEN-SOURCE CATALOG</title>
+  <defs>
+    <linearGradient id="sb-catalog-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="rule-catalog-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3DDC97" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#30363D" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="63" rx="10" fill="url(#sb-catalog-dark)" stroke="#21262D" stroke-width="1"/>
+  <rect x="0" y="14" width="4" height="36" rx="2" fill="#3DDC97"/>
+  <g transform="translate(22, 20)" aria-hidden="true">
+    <rect x="3" y="3" width="7" height="7" rx="1.5" fill="none" stroke="#3DDC97" stroke-width="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.5" fill="none" stroke="#3DDC97" stroke-width="1.8"/><rect x="3" y="14" width="7" height="7" rx="1.5" fill="none" stroke="#3DDC97" stroke-width="1.8"/><rect x="14" y="14" width="7" height="7" rx="1.5" fill="none" stroke="#3DDC97" stroke-width="1.8"/>
+  </g>
+  <text x="60" y="38" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:13px;font-weight:700;fill:#3DDC97;letter-spacing:0.06em;">03 //</text>
+  <text x="114" y="39" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:21px;font-weight:700;fill:#E6EDF3;letter-spacing:0.04em;">OPEN-SOURCE CATALOG</text>
+  <text x="1174" y="38" text-anchor="end" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:14px;fill:#8B949E;">Auto-synced repository count, stats, and recent updates</text>
+  <line x1="22" y1="54" x2="1178" y2="54" stroke="url(#rule-catalog-dark)" stroke-width="1.2"/>
+</svg>

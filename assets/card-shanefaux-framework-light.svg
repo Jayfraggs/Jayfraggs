@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 144" width="1200" height="144" role="img" aria-label="shanefaux-framework — Fact-checks viral photo and video claims using geometry, physics, forensics, and vision ML. (Offline models)">
+  <title>shanefaux-framework</title>
+  <rect x="0.5" y="0.5" width="1199" height="143" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="0" y="18" width="4" height="108" rx="2" fill="#CF222E"/>
+
+  <!-- Category & status pills -->
+  <rect x="32" y="18" width="112" height="22" rx="11" fill="#FDECEB" stroke="#CF222E" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="88.0" y="33" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:10.5px;font-weight:700;letter-spacing:0.06em;fill:#CF222E;">VISION ML</text>
+
+  <rect x="154" y="18" width="92" height="22" rx="11" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/>
+  <text x="200.0" y="33" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:10.5px;fill:#59636E;">unreleased</text>
+
+  <!-- Repo name & description -->
+  <text x="32" y="68" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:24px;font-weight:700;fill:#1F2328;">shanefaux-framework</text>
+  <text x="32" y="92" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:15.5px;fill:#59636E;">Fact-checks viral photo and video claims using geometry, physics, forensics, and vision ML.</text>
+
+  <!-- Chips -->
+  <rect x="32" y="102" width="65" height="24" rx="12" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/><text x="64.6" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#59636E;">OpenCV</text><rect x="105" y="102" width="58" height="24" rx="12" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/><text x="134.2" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#59636E;">NumPy</text><rect x="171" y="102" width="72" height="24" rx="12" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/><text x="207.4" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#59636E;">SAM 2.1</text><rect x="252" y="102" width="123" height="24" rx="12" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/><text x="313.0" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#59636E;">Depth Anything</text>
+
+  <!-- Right metric panel -->
+  <line x1="900" y1="22" x2="900" y2="122" stroke="#E1E6EC" stroke-width="1"/>
+  <circle cx="932" cy="40" r="5" fill="#3572A5"/>
+  <text x="945" y="44" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:12px;font-weight:600;fill:#59636E;">Python</text>
+  <text x="926" y="84" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:24px;font-weight:700;fill:#CF222E;">Offline models</text>
+  <text x="926" y="110" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:12.5px;fill:#59636E;">SHA-locked · 152 test funcs</text>
+</svg>
