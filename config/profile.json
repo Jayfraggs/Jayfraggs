@@ -14,11 +14,11 @@
   "featured_repos": [
     "caliper",
     "obsidian-mcp",
+    "obsidian-link-exploder-main",
     "md2site",
     "shanefaux-framework",
     "Moises-without-the-noises",
-    "stepsolver",
-    "obsidian-link-exploder-main"
+    "stepsolver"
   ],
   "extended_forks": [],
   "exclude_archived": true,
