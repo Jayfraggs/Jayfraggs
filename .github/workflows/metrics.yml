@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "41 3 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_metrics_svg.py"
+      - ".github/workflows/metrics.yml"
 
 permissions:
   contents: write
@@ -15,33 +20,24 @@ concurrency:
 jobs:
   metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Generate metrics.svg
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: Jayfraggs
-          repo: Jayfraggs
-          template: classic
-          filename: metrics.svg
-          output_action: commit
-          committer_branch: output
-          committer_message: "chore(output): refresh metrics SVG"
-          use_prebuilt_image: yes
-          base: header, repositories
-          base_indepth: no
-          config_twemoji: no
-          plugin_languages: yes
-          plugin_languages_indepth: no
-          plugin_languages_limit: 6
-          plugin_languages_threshold: 0%
-          extras_css: |
-            svg {
-              background-color: #0D1117;
-              border: 1px solid #30363D;
-              border-radius: 8px;
-              color: #E6EDF3;
-            }
-            .h2, h2 { color: #E6EDF3; }
-            .field { color: #8B949E; }
-            .field svg { fill: #3DDC97; }
+          python-version: "3.12"
+
+      - name: Generate dark and light metrics SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m scripts.update_metrics_svg
+
+      - name: Validate generated SVGs
+        run: python scripts/check_assets.py build-metrics
+
+      - name: Publish metrics SVGs to output branch
+        run: |
+          bash scripts/publish_output.sh build-metrics "chore(output): refresh metrics SVGs"
