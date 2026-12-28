@@ -1,37 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Jayfraggs — Folajimi Olabode. Agent tooling, applied ML, fullstack dev, automation, Class of 2029.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 364" width="640" height="364" role="img" aria-label="Jayfraggs — Folajimi Olabode. Agent tooling, applied ML, fullstack dev, automation, Class of 2029.">
   <title>Jayfraggs — Folajimi Olabode</title>
   <defs>
     <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F6F8FA"/>
       <stop offset="100%" stop-color="#FFFFFF"/>
     </linearGradient>
-    <radialGradient id="glow-light" cx="78%" cy="42%" r="48%">
+    <radialGradient id="glow-light" cx="85%" cy="18%" r="55%">
       <stop offset="0%" stop-color="#0B7A52" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#0B7A52" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-l-light" cx="16%" cy="20%" r="40%">
-      <stop offset="0%" stop-color="#0B7A52" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#0B7A52" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+    <pattern id="dots-light" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="1.1" fill="#C2CBD4" fill-opacity="0.65"/>
     </pattern>
   </defs>
   <style>
-    .chip { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; fill: #0B7A52; }
-    .name { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 66px; font-weight: 700; letter-spacing: -0.03em; fill: #1F2328; }
-    .formal { font-family: -apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 400; fill: #59636E; }
-    .prompt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 18px; font-weight: 700; fill: #0B7A52; }
-    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 17px; fill: #1F2328; opacity: 0; }
+    .chip { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; fill: #0B7A52; }
+    .name { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 62px; font-weight: 700; letter-spacing: -0.03em; fill: #1F2328; }
+    .formal { font-family: -apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 21px; font-weight: 500; fill: #59636E; }
+    .prompt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 19px; font-weight: 700; fill: #0B7A52; }
+    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 18px; font-weight: 500; fill: #1F2328; opacity: 0; }
     .tag1 { animation: c1 16s infinite; }
     .tag2 { animation: c2 16s infinite; }
     .tag3 { animation: c3 16s infinite; }
     .tag4 { animation: c4 16s infinite; }
     .pulse { animation: p 2.4s ease-in-out infinite; }
-    .panel-title { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; fill: #59636E; }
-    .stat-k { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #59636E; }
-    .stat-v { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 28px; font-weight: 700; fill: #1F2328; }
-    .stat-accent { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 28px; font-weight: 700; fill: #0B7A52; }
+    .sk { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.05em; fill: #59636E; }
+    .sv { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 29px; font-weight: 700; fill: #1F2328; }
+    .sa { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 29px; font-weight: 700; fill: #0B7A52; }
     @keyframes c1 { 0%, 22% { opacity: 1; } 25%, 97% { opacity: 0; } 100% { opacity: 1; } }
     @keyframes c2 { 0%, 22% { opacity: 0; } 25%, 47% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @keyframes c3 { 0%, 47% { opacity: 0; } 50%, 72% { opacity: 1; } 75%, 100% { opacity: 0; } }
@@ -43,161 +38,94 @@
       .tag1 { opacity: 1; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="14" fill="url(#bg-light)" stroke="#D0D7DE" stroke-width="1"/>
-  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#dots-light)" opacity="0.55"/>
-  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#glow-light)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#glow-l-light)"/>
-  <rect x="0" y="34" width="4" height="252" rx="2" fill="#0B7A52"/>
+  <rect x="0.5" y="0.5" width="639" height="363" rx="14" fill="url(#bg-light)" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect x="1" y="1" width="638" height="362" rx="14" fill="url(#dots-light)" opacity="0.55"/>
+  <rect x="1" y="1" width="638" height="362" rx="14" fill="url(#glow-light)"/>
+  <rect x="0" y="28" width="5" height="308" rx="2.5" fill="#0B7A52"/>
 
   <!-- Status pill -->
-  <rect x="56" y="42" width="356" height="28" rx="14" fill="#E2F4EC" stroke="#0B7A52" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="74" cy="56" r="4.5" fill="#0B7A52" class="pulse"/>
-  <text x="88" y="60" class="chip">OPEN TO INTERNSHIPS &amp; OSS · CLASS OF 2029</text>
+  <rect x="28" y="26" width="420" height="32" rx="16" fill="#E2F4EC" stroke="#0B7A52" stroke-opacity="0.5" stroke-width="1.2"/>
+  <circle cx="48" cy="42" r="5" fill="#0B7A52" class="pulse"/>
+  <text x="64" y="47" class="chip">OPEN TO INTERNSHIPS &amp; OSS · 2029</text>
 
-  <!-- Identity block -->
-  <text x="56" y="148" class="name">Jayfraggs</text>
-  <text x="58" y="184" class="formal">Folajimi Olabode  ·  AI Engineering, Tooling &amp; Fullstack</text>
+  <!-- Identity -->
+  <text x="28" y="122" class="name">Jayfraggs</text>
+  <text x="30" y="156" class="formal">Folajimi Olabode · AI, Tooling &amp; Fullstack</text>
 
-  <!-- Terminal tagline box -->
-  <rect x="56" y="210" width="664" height="44" rx="8" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
-  <text x="74" y="238" class="prompt">&#x203A;</text>
-  <text x="96" y="238" class="tag tag1">Agent tooling, MCP servers &amp; developer infrastructure</text>
-  <text x="96" y="238" class="tag tag2">Applied ML — offline vision forensics &amp; audio stems</text>
-  <text x="96" y="238" class="tag tag3">Fullstack apps &amp; deterministic automation workflows</text>
-  <text x="96" y="238" class="tag tag4">Measured, tested, honest limits · branching into robotics</text>
+  <!-- Tagline terminal bar -->
+  <rect x="28" y="178" width="584" height="46" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+  <text x="46" y="207" class="prompt">&#x203A;</text>
+  <text x="68" y="207" class="tag tag1">Agent tooling, MCP servers &amp; dev infra</text>
+  <text x="68" y="207" class="tag tag2">Applied ML — vision forensics &amp; audio</text>
+  <text x="68" y="207" class="tag tag3">Fullstack apps &amp; automation workflows</text>
+  <text x="68" y="207" class="tag tag4">Tested &amp; measured · branching to robotics</text>
 
-  <!-- Right telemetry snapshot panel -->
-  <rect x="764" y="42" width="380" height="214" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
-  <line x1="764" y1="74" x2="1144" y2="74" stroke="#E1E6EC" stroke-width="1"/>
-  <circle cx="786" cy="58" r="4" fill="#FF5F56"/>
-  <circle cx="802" cy="58" r="4" fill="#FFBD2E"/>
-  <circle cx="818" cy="58" r="4" fill="#0B7A52"/>
-  <text x="836" y="62" class="panel-title">jayfraggs // telemetry.snap</text>
+  <!-- Stacked full-width telemetry strip (big readable KPIs on mobile!) -->
+  <rect x="28" y="242" width="584" height="78" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+  <line x1="174" y1="256" x2="174" y2="306" stroke="#E1E6EC" stroke-width="1.2"/>
+  <line x1="320" y1="256" x2="320" y2="306" stroke="#E1E6EC" stroke-width="1.2"/>
+  <line x1="466" y1="256" x2="466" y2="306" stroke="#E1E6EC" stroke-width="1.2"/>
 
-  <text x="788" y="102" class="stat-k">PUBLIC REPOS</text>
-  <text x="788" y="132" class="stat-v">10</text>
-  <text x="968" y="102" class="stat-k">FEATURED</text>
-  <text x="968" y="132" class="stat-accent">7</text>
-  <text x="788" y="158" class="stat-k">TEST FUNCS (6 REPOS)</text>
-  <text x="788" y="182" class="stat-k" style="font-size:15px;font-weight:700;fill:#1F2328;">2,297+</text>
-  <text x="968" y="158" class="stat-k">CONTRIBS / YR</text>
-  <text x="968" y="182" class="stat-k" style="font-size:15px;font-weight:700;fill:#1F2328;">514</text>
-  <g aria-hidden="true">
-    <rect x="788" y="224" width="10" height="16" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="804" y="212" width="10" height="28" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="820" y="218" width="10" height="22" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="836" y="202" width="10" height="38" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="852" y="210" width="10" height="30" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="868" y="196" width="10" height="44" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="884" y="214" width="10" height="26" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="900" y="192" width="10" height="48" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="916" y="206" width="10" height="34" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="932" y="188" width="10" height="52" rx="2" fill="#0B7A52" fill-opacity="0.32"/>
-    <rect x="948" y="200" width="10" height="40" rx="2" fill="#0B7A52" fill-opacity="0.58"/>
-    <rect x="964" y="204" width="10" height="36" rx="2" fill="#0B7A52" fill-opacity="0.58"/>
-    <rect x="980" y="184" width="10" height="56" rx="2" fill="#0B7A52" fill-opacity="0.58"/>
-    <rect x="996" y="194" width="10" height="46" rx="2" fill="#0B7A52" fill-opacity="0.58"/>
-    <rect x="1012" y="178" width="10" height="62" rx="2" fill="#0B7A52" fill-opacity="0.58"/>
-    <rect x="1028" y="190" width="10" height="50" rx="2" fill="#0B7A52" fill-opacity="0.58"/>
-    <rect x="1044" y="198" width="10" height="42" rx="2" fill="#0B7A52" fill-opacity="0.90"/>
-    <rect x="1060" y="174" width="10" height="66" rx="2" fill="#0B7A52" fill-opacity="0.90"/>
-    <rect x="1076" y="182" width="10" height="58" rx="2" fill="#0B7A52" fill-opacity="0.90"/>
-    <rect x="1092" y="170" width="10" height="70" rx="2" fill="#0B7A52" fill-opacity="0.90"/>
-  </g>
+  <text x="101" y="268" text-anchor="middle" class="sk">REPOS</text>
+  <text x="101" y="302" text-anchor="middle" class="sv">10</text>
+  <text x="247" y="268" text-anchor="middle" class="sk">FEATURED</text>
+  <text x="247" y="302" text-anchor="middle" class="sa">7</text>
+  <text x="393" y="268" text-anchor="middle" class="sk">TEST FUNCS</text>
+  <text x="393" y="302" text-anchor="middle" class="sv">2.3k+</text>
+  <text x="539" y="268" text-anchor="middle" class="sk">CONTRIBS/YR</text>
+  <text x="539" y="302" text-anchor="middle" class="sa">526</text>
 
   <!-- Caliper ruler -->
   <g aria-hidden="true">
-    <line x1="56" y1="300" x2="1144" y2="300" stroke="#D0D7DE" stroke-width="1"/>
-    <line x1="56" y1="282" x2="56" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
-    <line x1="68" y1="294" x2="68" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="80" y1="294" x2="80" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="92" y1="294" x2="92" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="104" y1="294" x2="104" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="116" y1="289" x2="116" y2="300" stroke="#0B7A52" stroke-opacity="0.48" stroke-width="1"/>
-    <line x1="128" y1="294" x2="128" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="140" y1="294" x2="140" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="152" y1="294" x2="152" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="164" y1="294" x2="164" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="176" y1="282" x2="176" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
-    <line x1="188" y1="294" x2="188" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="200" y1="294" x2="200" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="212" y1="294" x2="212" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="224" y1="294" x2="224" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="236" y1="289" x2="236" y2="300" stroke="#0B7A52" stroke-opacity="0.48" stroke-width="1"/>
-    <line x1="248" y1="294" x2="248" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="260" y1="294" x2="260" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="272" y1="294" x2="272" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="284" y1="294" x2="284" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="296" y1="282" x2="296" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
-    <line x1="308" y1="294" x2="308" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="320" y1="294" x2="320" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="332" y1="294" x2="332" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="344" y1="294" x2="344" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="356" y1="289" x2="356" y2="300" stroke="#0B7A52" stroke-opacity="0.48" stroke-width="1"/>
-    <line x1="368" y1="294" x2="368" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="380" y1="294" x2="380" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="392" y1="294" x2="392" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="404" y1="294" x2="404" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="416" y1="282" x2="416" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
-    <line x1="428" y1="294" x2="428" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="440" y1="294" x2="440" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="452" y1="294" x2="452" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="464" y1="294" x2="464" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="476" y1="289" x2="476" y2="300" stroke="#0B7A52" stroke-opacity="0.48" stroke-width="1"/>
-    <line x1="488" y1="294" x2="488" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="500" y1="294" x2="500" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="512" y1="294" x2="512" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="524" y1="294" x2="524" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="536" y1="282" x2="536" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
-    <line x1="548" y1="294" x2="548" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="560" y1="294" x2="560" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="572" y1="294" x2="572" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="584" y1="294" x2="584" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="596" y1="289" x2="596" y2="300" stroke="#0B7A52" stroke-opacity="0.48" stroke-width="1"/>
-    <line x1="608" y1="294" x2="608" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="620" y1="294" x2="620" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="632" y1="294" x2="632" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="644" y1="294" x2="644" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="656" y1="282" x2="656" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
-    <line x1="668" y1="294" x2="668" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="680" y1="294" x2="680" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="692" y1="294" x2="692" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="704" y1="294" x2="704" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="716" y1="289" x2="716" y2="300" stroke="#0B7A52" stroke-opacity="0.48" stroke-width="1"/>
-    <line x1="728" y1="294" x2="728" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="740" y1="294" x2="740" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="752" y1="294" x2="752" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="764" y1="294" x2="764" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="776" y1="282" x2="776" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
-    <line x1="788" y1="294" x2="788" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="800" y1="294" x2="800" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="812" y1="294" x2="812" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="824" y1="294" x2="824" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="836" y1="289" x2="836" y2="300" stroke="#0B7A52" stroke-opacity="0.48" stroke-width="1"/>
-    <line x1="848" y1="294" x2="848" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="860" y1="294" x2="860" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="872" y1="294" x2="872" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="884" y1="294" x2="884" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="896" y1="282" x2="896" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
-    <line x1="908" y1="294" x2="908" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="920" y1="294" x2="920" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="932" y1="294" x2="932" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="944" y1="294" x2="944" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="956" y1="289" x2="956" y2="300" stroke="#0B7A52" stroke-opacity="0.48" stroke-width="1"/>
-    <line x1="968" y1="294" x2="968" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="980" y1="294" x2="980" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="992" y1="294" x2="992" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1004" y1="294" x2="1004" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1016" y1="282" x2="1016" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
-    <line x1="1028" y1="294" x2="1028" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1040" y1="294" x2="1040" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1052" y1="294" x2="1052" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1064" y1="294" x2="1064" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1076" y1="289" x2="1076" y2="300" stroke="#0B7A52" stroke-opacity="0.48" stroke-width="1"/>
-    <line x1="1088" y1="294" x2="1088" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1100" y1="294" x2="1100" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1112" y1="294" x2="1112" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1124" y1="294" x2="1124" y2="300" stroke="#0B7A52" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="1136" y1="282" x2="1136" y2="300" stroke="#0B7A52" stroke-opacity="0.80" stroke-width="1.5"/>
+    <line x1="28" y1="344" x2="612" y2="344" stroke="#D0D7DE" stroke-width="1"/>
+    <line x1="28" y1="330" x2="28" y2="344" stroke="#0B7A52" stroke-opacity="0.85" stroke-width="1.6"/>
+    <line x1="40" y1="339" x2="40" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="52" y1="339" x2="52" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="64" y1="339" x2="64" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="76" y1="339" x2="76" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="88" y1="335" x2="88" y2="344" stroke="#0B7A52" stroke-opacity="0.50" stroke-width="1.1"/>
+    <line x1="100" y1="339" x2="100" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="112" y1="339" x2="112" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="124" y1="339" x2="124" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="136" y1="339" x2="136" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="148" y1="330" x2="148" y2="344" stroke="#0B7A52" stroke-opacity="0.85" stroke-width="1.6"/>
+    <line x1="160" y1="339" x2="160" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="172" y1="339" x2="172" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="184" y1="339" x2="184" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="196" y1="339" x2="196" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="208" y1="335" x2="208" y2="344" stroke="#0B7A52" stroke-opacity="0.50" stroke-width="1.1"/>
+    <line x1="220" y1="339" x2="220" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="232" y1="339" x2="232" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="244" y1="339" x2="244" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="256" y1="339" x2="256" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="268" y1="330" x2="268" y2="344" stroke="#0B7A52" stroke-opacity="0.85" stroke-width="1.6"/>
+    <line x1="280" y1="339" x2="280" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="292" y1="339" x2="292" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="304" y1="339" x2="304" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="316" y1="339" x2="316" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="328" y1="335" x2="328" y2="344" stroke="#0B7A52" stroke-opacity="0.50" stroke-width="1.1"/>
+    <line x1="340" y1="339" x2="340" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="352" y1="339" x2="352" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="364" y1="339" x2="364" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="376" y1="339" x2="376" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="388" y1="330" x2="388" y2="344" stroke="#0B7A52" stroke-opacity="0.85" stroke-width="1.6"/>
+    <line x1="400" y1="339" x2="400" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="412" y1="339" x2="412" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="424" y1="339" x2="424" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="436" y1="339" x2="436" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="448" y1="335" x2="448" y2="344" stroke="#0B7A52" stroke-opacity="0.50" stroke-width="1.1"/>
+    <line x1="460" y1="339" x2="460" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="472" y1="339" x2="472" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="484" y1="339" x2="484" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="496" y1="339" x2="496" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="508" y1="330" x2="508" y2="344" stroke="#0B7A52" stroke-opacity="0.85" stroke-width="1.6"/>
+    <line x1="520" y1="339" x2="520" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="532" y1="339" x2="532" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="544" y1="339" x2="544" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="556" y1="339" x2="556" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="568" y1="335" x2="568" y2="344" stroke="#0B7A52" stroke-opacity="0.50" stroke-width="1.1"/>
+    <line x1="580" y1="339" x2="580" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="592" y1="339" x2="592" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
+    <line x1="604" y1="339" x2="604" y2="344" stroke="#0B7A52" stroke-opacity="0.24" stroke-width="1"/>
   </g>
 </svg>

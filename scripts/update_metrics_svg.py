@@ -114,6 +114,7 @@ def weekly_totals(weeks: list[dict]) -> list[int]:
 
 
 def render_metrics_svg(data: dict, tokens: dict, *, updated_utc: str, theme: str = "dark") -> str:
+    vw, vh = 640, 326
     bg = tokens["bg"]
     surface = tokens["surface"]
     border = tokens["border"]
@@ -121,8 +122,8 @@ def render_metrics_svg(data: dict, tokens: dict, *, updated_utc: str, theme: str
     muted = tokens["muted"]
     accent = tokens["accent"]
 
-    # Language stacked bar (width 816, x=32..848)
-    bar_x, bar_y, bar_w, bar_h = 32, 166, 816, 12
+    # Language stacked bar (x=28..612, width 584)
+    bar_x, bar_y, bar_w, bar_h = 28, 224, 584, 16
     bar_segments: list[str] = []
     langs = data.get("languages") or []
     total_pct = sum(l["pct"] for l in langs) or 100.0
@@ -136,74 +137,74 @@ def render_metrics_svg(data: dict, tokens: dict, *, updated_utc: str, theme: str
         )
         cur_x += seg_w
 
-    # Language legend (2 rows of 3)
+    # Language legend (3 rows of 2 so names + percentages are huge and readable on phones!)
     legend_svg: list[str] = []
     for i, l in enumerate(langs[:6]):
-        col = i % 3
-        row = i // 3
-        lx = 32 + col * 276
-        ly = 204 + row * 24
+        col = i % 2
+        row = i // 2
+        lx = 28 + col * 298
+        ly = 266 + row * 24
         legend_svg.append(
-            f'<circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{html.escape(l["color"])}"/>'
-            f'<text x="{lx + 16}" y="{ly}" style="font-family:{SANS};font-size:13px;font-weight:600;fill:{text};">{html.escape(l["name"])}</text>'
-            f'<text x="{lx + 180}" y="{ly}" style="font-family:{MONO};font-size:12px;fill:{muted};">{l["pct"]:.1f}%</text>'
+            f'<circle cx="{lx + 6}" cy="{ly - 5}" r="5.5" fill="{html.escape(l["color"])}"/>'
+            f'<text x="{lx + 18}" y="{ly}" style="font-family:{SANS};font-size:16px;font-weight:600;fill:{text};">{html.escape(l["name"])}</text>'
+            f'<text x="{lx + 276}" y="{ly}" text-anchor="end" style="font-family:{MONO};font-size:15px;font-weight:600;fill:{muted};">{l["pct"]:.1f}%</text>'
         )
 
-    # Weekly contribution sparkline (right header area x=540..848, y=68..122)
+    # Full-width 52-week contribution sparkline (x=28..612, y=144..188)
     weeks = data.get("weekly") or []
     spark_svg: list[str] = []
     if weeks:
         max_v = max(weeks) or 1
         n = len(weeks)
-        slot = 308 / max(n, 1)
-        bw = max(2.2, slot * 0.68)
+        slot = 584 / max(n, 1)
+        bw = max(4.0, slot * 0.68)
         for i, val in enumerate(weeks):
-            bh = 3.0 if val == 0 else max(5.0, (val / max_v) * 48.0)
-            bx = 540 + i * slot
-            by = 122 - bh
+            bh = 4.0 if val == 0 else max(7.0, (val / max_v) * 44.0)
+            bx = 28 + i * slot
+            by = 188 - bh
             op = "0.22" if val == 0 else ("0.95" if val >= max_v * 0.6 else "0.58")
             spark_svg.append(
-                f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="1.2" fill="{accent}" fill-opacity="{op}"/>'
+                f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="1.6" fill="{accent}" fill-opacity="{op}"/>'
             )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 256" width="880" height="256" role="img" aria-label="GitHub metrics for Jayfraggs: {data['count']} repos, {data['stars']} stars, {data['watchers']} watchers, {data['contributions']} contributions in the past year">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {vw} {vh}" width="{vw}" height="{vh}" role="img" aria-label="GitHub metrics for Jayfraggs: {data['count']} repos, {data['stars']} stars, {data['watchers']} watchers, {data['contributions']} contributions in the past year">
   <title>Jayfraggs GitHub Metrics</title>
   <defs>
     <clipPath id="lang-clip-{theme}">
-      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="6"/>
+      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="8"/>
     </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="255" rx="12" fill="{bg}" stroke="{border}" stroke-width="1"/>
-  <rect x="0" y="20" width="4" height="216" rx="2" fill="{accent}"/>
+  <rect x="0.5" y="0.5" width="{vw - 1}" height="{vh - 1}" rx="14" fill="{bg}" stroke="{border}" stroke-width="1.2"/>
+  <rect x="0" y="20" width="5" height="{vh - 40}" rx="2.5" fill="{accent}"/>
 
   <!-- Header -->
-  <text x="32" y="38" style="font-family:{MONO};font-size:12px;font-weight:700;letter-spacing:0.08em;fill:{accent};">METRICS //</text>
-  <text x="116" y="38" style="font-family:{MONO};font-size:14px;font-weight:700;fill:{text};">Jayfraggs · Public GitHub Telemetry</text>
-  <text x="848" y="38" text-anchor="end" style="font-family:{MONO};font-size:11px;fill:{muted};">Updated {html.escape(updated_utc)}</text>
-  <line x1="32" y1="52" x2="848" y2="52" stroke="{border}" stroke-width="1" stroke-opacity="0.7"/>
+  <text x="28" y="38" style="font-family:{MONO};font-size:15px;font-weight:700;letter-spacing:0.06em;fill:{accent};">METRICS //</text>
+  <text x="142" y="38" style="font-family:{MONO};font-size:16px;font-weight:700;fill:{text};">Public Telemetry</text>
+  <text x="612" y="38" text-anchor="end" style="font-family:{MONO};font-size:12.5px;fill:{muted};">{html.escape(updated_utc)}</text>
+  <line x1="28" y1="52" x2="612" y2="52" stroke="{border}" stroke-width="1" stroke-opacity="0.7"/>
 
-  <!-- KPI row -->
-  <text x="32" y="80" style="font-family:{MONO};font-size:10.5px;letter-spacing:0.08em;fill:{muted};">PUBLIC REPOS</text>
-  <text x="32" y="114" style="font-family:{MONO};font-size:30px;font-weight:700;fill:{text};">{data['count']}</text>
+  <!-- 4-column KPI row -->
+  <text x="96" y="78" text-anchor="middle" style="font-family:{MONO};font-size:12px;font-weight:600;letter-spacing:0.06em;fill:{muted};">REPOS</text>
+  <text x="96" y="114" text-anchor="middle" style="font-family:{MONO};font-size:34px;font-weight:700;fill:{text};">{data['count']}</text>
 
-  <text x="160" y="80" style="font-family:{MONO};font-size:10.5px;letter-spacing:0.08em;fill:{muted};">STARS</text>
-  <text x="160" y="114" style="font-family:{MONO};font-size:30px;font-weight:700;fill:{accent};">{data['stars']}</text>
+  <text x="244" y="78" text-anchor="middle" style="font-family:{MONO};font-size:12px;font-weight:600;letter-spacing:0.06em;fill:{muted};">STARS</text>
+  <text x="244" y="114" text-anchor="middle" style="font-family:{MONO};font-size:34px;font-weight:700;fill:{accent};">{data['stars']}</text>
 
-  <text x="272" y="80" style="font-family:{MONO};font-size:10.5px;letter-spacing:0.08em;fill:{muted};">WATCHERS</text>
-  <text x="272" y="114" style="font-family:{MONO};font-size:30px;font-weight:700;fill:{text};">{data['watchers']}</text>
+  <text x="392" y="78" text-anchor="middle" style="font-family:{MONO};font-size:12px;font-weight:600;letter-spacing:0.06em;fill:{muted};">WATCHERS</text>
+  <text x="392" y="114" text-anchor="middle" style="font-family:{MONO};font-size:34px;font-weight:700;fill:{text};">{data['watchers']}</text>
 
-  <text x="394" y="80" style="font-family:{MONO};font-size:10.5px;letter-spacing:0.08em;fill:{muted};">CONTRIBS (12M)</text>
-  <text x="394" y="114" style="font-family:{MONO};font-size:30px;font-weight:700;fill:{text};">{data['contributions']}</text>
+  <text x="540" y="78" text-anchor="middle" style="font-family:{MONO};font-size:12px;font-weight:600;letter-spacing:0.06em;fill:{muted};">CONTRIBS</text>
+  <text x="540" y="114" text-anchor="middle" style="font-family:{MONO};font-size:34px;font-weight:700;fill:{accent};">{data['contributions']}</text>
 
-  <!-- 52-week sparkline -->
-  <text x="540" y="69" style="font-family:{MONO};font-size:10px;letter-spacing:0.08em;fill:{muted};">WEEKLY ACTIVITY (52W)</text>
+  <!-- Full-width 52-week sparkline -->
+  <text x="28" y="140" style="font-family:{MONO};font-size:12px;font-weight:600;letter-spacing:0.06em;fill:{muted};">WEEKLY ACTIVITY (52 WEEKS)</text>
   <g aria-hidden="true">
     {"".join(spark_svg)}
   </g>
 
   <!-- Language breakdown -->
-  <text x="32" y="156" style="font-family:{MONO};font-size:10.5px;letter-spacing:0.08em;fill:{muted};">LANGUAGES BY CODE SIZE (PUBLIC NON-FORK REPOS)</text>
-  <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="6" fill="{surface}"/>
+  <text x="28" y="214" style="font-family:{MONO};font-size:12px;font-weight:600;letter-spacing:0.06em;fill:{muted};">LANGUAGES BY CODE SIZE</text>
+  <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="8" fill="{surface}"/>
   <g clip-path="url(#lang-clip-{theme})">
     {"".join(bar_segments)}
   </g>

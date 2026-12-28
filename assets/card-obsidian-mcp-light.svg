@@ -1,26 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 144" width="1200" height="144" role="img" aria-label="obsidian-mcp — Lets Claude and other LLM apps read, search, and manage Obsidian notes and Kanban boards. (101 MCP tools)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" role="img" aria-label="obsidian-mcp — Lets Claude and other LLM apps read, search, and manage Obsidian notes and Kanban boards. (101 MCP tools)">
   <title>obsidian-mcp</title>
-  <rect x="0.5" y="0.5" width="1199" height="143" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
-  <rect x="0" y="18" width="4" height="108" rx="2" fill="#8250DF"/>
+  <rect x="0.5" y="0.5" width="639" height="219" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect x="0" y="20" width="5" height="180" rx="2.5" fill="#8250DF"/>
 
-  <!-- Category & status pills -->
-  <rect x="32" y="18" width="112" height="22" rx="11" fill="#F2ECFC" stroke="#8250DF" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="88.0" y="33" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:10.5px;font-weight:700;letter-spacing:0.06em;fill:#8250DF;">MCP SERVER</text>
+  <!-- Top row: category pill + status pill + language -->
+  <rect x="28" y="20" width="132" height="28" rx="14" fill="#F2ECFC" stroke="#8250DF" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="94.0" y="39" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:13px;font-weight:700;letter-spacing:0.05em;fill:#8250DF;">MCP SERVER</text>
 
-  <rect x="154" y="18" width="86" height="22" rx="11" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/>
-  <text x="197.0" y="33" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:10.5px;fill:#59636E;">v0.3.1</text>
+  <rect x="170" y="20" width="106" height="28" rx="14" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1.2"/>
+  <text x="223.0" y="39" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:12.5px;font-weight:600;fill:#59636E;">v0.3.1</text>
 
-  <!-- Repo name & description -->
-  <text x="32" y="68" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:24px;font-weight:700;fill:#1F2328;">obsidian-mcp</text>
-  <text x="32" y="92" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:15.5px;fill:#59636E;">Lets Claude and other LLM apps read, search, and manage Obsidian notes and Kanban boards.</text>
+  <circle cx="522" cy="34" r="6" fill="#3572A5"/>
+  <text x="536" y="39" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:14.5px;font-weight:600;fill:#59636E;">Python</text>
 
-  <!-- Chips -->
-  <rect x="32" y="102" width="72" height="24" rx="12" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/><text x="68.2" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#59636E;">FastMCP</text><rect x="112" y="102" width="72" height="24" rx="12" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/><text x="148.6" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#59636E;">FastAPI</text><rect x="193" y="102" width="80" height="24" rx="12" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/><text x="232.6" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#59636E;">Watchdog</text><rect x="280" y="102" width="65" height="24" rx="12" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1"/><text x="313.0" y="118" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:11.5px;fill:#59636E;">Web UI</text>
+  <!-- Repo name & 2-line readable description -->
+  <text x="28" y="88" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:32px;font-weight:700;fill:#1F2328;letter-spacing:-0.02em;">obsidian-mcp</text>
+  <text x="28" y="118" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:19.5px;fill:#59636E;">Lets Claude and other LLM apps read, search, and</text>
+  <text x="28" y="144" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:19.5px;fill:#59636E;">manage Obsidian notes and Kanban boards.</text>
 
-  <!-- Right metric panel -->
-  <line x1="900" y1="22" x2="900" y2="122" stroke="#E1E6EC" stroke-width="1"/>
-  <circle cx="932" cy="40" r="5" fill="#3572A5"/>
-  <text x="945" y="44" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:12px;font-weight:600;fill:#59636E;">Python</text>
-  <text x="926" y="84" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:24px;font-weight:700;fill:#8250DF;">101 MCP tools</text>
-  <text x="926" y="110" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:12.5px;fill:#59636E;">7 Kanban tools · 312 test funcs</text>
+  <!-- Bottom row: bold proof metric pill + concise stack chips -->
+  <rect x="28" y="168" width="153.5" height="32" rx="16" fill="#F2ECFC" stroke="#8250DF" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="104.8" y="189" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:14.5px;font-weight:700;fill:#8250DF;">101 MCP tools</text>
+  <rect x="194" y="168" width="86" height="32" rx="16" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1.2"/><text x="236.3" y="189" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:13.5px;font-weight:500;fill:#59636E;">FastMCP</text><rect x="289" y="168" width="86" height="32" rx="16" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1.2"/><text x="331.9" y="189" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:13.5px;font-weight:500;fill:#59636E;">FastAPI</text><rect x="385" y="168" width="94" height="32" rx="16" fill="#EFF2F5" stroke="#E1E6EC" stroke-width="1.2"/><text x="431.9" y="189" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:13.5px;font-weight:500;fill:#59636E;">Watchdog</text>
 </svg>
