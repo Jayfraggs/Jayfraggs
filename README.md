@@ -220,7 +220,10 @@ Top languages: Python (6), TypeScript (2), JavaScript (1)
 <!-- SNAKE:END -->
 
 <!-- METRICS:START -->
-<img alt="GitHub repository and language metrics for Jayfraggs" src="https://raw.githubusercontent.com/Jayfraggs/Jayfraggs/output/metrics.svg" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jayfraggs/Jayfraggs/output/metrics-dark.svg">
+  <img alt="GitHub repository, contribution, and language metrics for Jayfraggs" src="https://raw.githubusercontent.com/Jayfraggs/Jayfraggs/output/metrics-light.svg" width="100%">
+</picture>
 <!-- METRICS:END -->
 
 <p><strong>Recent public events</strong></p>
