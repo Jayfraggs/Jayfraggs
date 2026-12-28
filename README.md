@@ -1,62 +1,159 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Jayfraggs — Folajimi Olabode. Agent tooling, applied ML, open source." src="assets/banner-light.svg" width="100%">
+  <img alt="Jayfraggs — Folajimi Olabode. Agent tooling, applied ML, fullstack dev, automation, Class of 2029." src="assets/banner-light.svg" width="100%">
 </picture>
 
-Open to internships (remote, hybrid or onsite) and to open-source collaboration. · [LinkedIn](https://www.linkedin.com/in/folajimi-olabode-8145a8444) · [X (@FolajimiOl96741)](https://x.com/FolajimiOl96741) · [olabodefolajimi@gmail.com](mailto:olabodefolajimi@gmail.com)
+<p align="center">
+  <a href="mailto:olabodefolajimi@gmail.com"><img alt="Email Folajimi Olabode" src="https://img.shields.io/badge/Email-Contact%20Me-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0D1117"></a>
+  <a href="https://www.linkedin.com/in/folajimi-olabode-8145a8444"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Folajimi%20Olabode-0A66C2?style=for-the-badge&labelColor=0D1117"></a>
+  <a href="https://x.com/FolajimiOl96741"><img alt="X profile" src="https://img.shields.io/badge/X-%40FolajimiOl96741-161B22?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=0D1117"></a>
+  <a href="https://github.com/Jayfraggs?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Jayfraggs-3DDC97?style=for-the-badge&logo=github&logoColor=3DDC97&labelColor=0D1117"></a>
+</p>
 
-## About
+<p align="center">
+  <a href="#featured-projects"><strong>Featured</strong></a> &nbsp;·&nbsp;
+  <a href="#tech-stack"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
+  <a href="#open-source-catalog"><strong>Catalog</strong></a> &nbsp;·&nbsp;
+  <a href="#activity-metrics"><strong>Activity</strong></a> &nbsp;·&nbsp;
+  <a href="#connect"><strong>Connect</strong></a>
+</p>
 
-I write tools for coding agents and developers—MCP servers, profiling toolkits, and static-site compilers—alongside fullstack apps, automation workflows, and AI/applied-ML pipelines for image forensics and music stem separation. My default loop is measurement first, automated tests, and honest documentation of limits. Class of 2029, planning to branch into robotics next.
+> I write tools for coding agents and developers — MCP servers, profiling toolkits, and static-site compilers — alongside fullstack apps, automation workflows, and AI/applied-ML pipelines for image forensics and music stem separation. My default loop is measurement first, automated tests, and honest documentation of limits. **Class of 2029, planning to branch into robotics next.**
+
+<a id="featured-projects"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img alt="Section divider" src="assets/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-projects-dark.svg">
+  <img alt="01 Featured Projects — Selected tools, MCP servers, and applied-ML builds" src="assets/sec-projects-light.svg" width="100%">
 </picture>
-
-## Featured projects
-
-**[caliper](https://github.com/Jayfraggs/caliper)** — Helps AI coding agents profile, benchmark, and speed up slow code with real measurements.  
-`Python 3.11+ · Hatch · pytest · GitHub Actions` · `2.0.0rc1` (pre-release tag `v1.0.0-beta.1`)  
-77 test files (331 test functions), 13 CI workflows; targets Claude Code, OpenCode, Codex, and Gemini CLI.  
-![caliper stars](https://img.shields.io/github/stars/Jayfraggs/caliper?style=flat-square&labelColor=30363D&color=3DDC97) ![caliper watchers](https://img.shields.io/github/watchers/Jayfraggs/caliper?style=flat-square&labelColor=30363D&color=3DDC97)
-
-**[obsidian-mcp](https://github.com/Jayfraggs/obsidian-mcp)** — Lets Claude and other LLM apps read, search, and manage your Obsidian notes and Kanban boards.  
-`Python 3.11+ · FastMCP · FastAPI · Watchdog` · `0.3.1` (tag `v0.1.0`)  
-101 MCP tool decorators (incl. 7 Kanban tools), BacklinkIndex, and 41 test files (312 test functions).  
-![obsidian-mcp stars](https://img.shields.io/github/stars/Jayfraggs/obsidian-mcp?style=flat-square&labelColor=30363D&color=3DDC97) ![obsidian-mcp watchers](https://img.shields.io/github/watchers/Jayfraggs/obsidian-mcp?style=flat-square&labelColor=30363D&color=3DDC97)
-
-**[obsidian-link-exploder-main](https://github.com/Jayfraggs/obsidian-link-exploder-main)** — Turns an Obsidian note's links into a visual canvas with folder groups, filters, and layouts.  
-`TypeScript · Rollup · Jest · Obsidian API` · unreleased · extends [benhughes/obsidian-link-exploder](https://github.com/benhughes/obsidian-link-exploder) (Ben Hughes)  
-Canvas logic decoupled from the Obsidian API for standalone Jest testing (`canvas.test.ts`).  
-![obsidian-link-exploder-main stars](https://img.shields.io/github/stars/Jayfraggs/obsidian-link-exploder-main?style=flat-square&labelColor=30363D&color=3DDC97) ![obsidian-link-exploder-main watchers](https://img.shields.io/github/watchers/Jayfraggs/obsidian-link-exploder-main?style=flat-square&labelColor=30363D&color=3DDC97)
-
-**[md2site](https://github.com/Jayfraggs/md2site)** — Turns a folder of Markdown files into an offline-ready docs website and catches broken links.  
-`Python 3.11+ · markdown-it-py · Jinja2 · Watchdog` · `v1.0.0` (PyPI: `md2site-cli`)  
-93 test files (581 test functions), 5 CI workflows, and live docs on GitHub Pages.  
-![md2site stars](https://img.shields.io/github/stars/Jayfraggs/md2site?style=flat-square&labelColor=30363D&color=3DDC97) ![md2site watchers](https://img.shields.io/github/watchers/Jayfraggs/md2site?style=flat-square&labelColor=30363D&color=3DDC97)
-
-**[shanefaux-framework](https://github.com/Jayfraggs/shanefaux-framework)** — Fact-checks viral photo and video claims using geometry, physics, forensics, and vision ML.  
-`Python 3.10+ · OpenCV · NumPy · PyTorch/HF` · unreleased  
-SHA-locked offline vision models (SAM 2.1, Depth Anything) and 38 test files (152 test functions).  
-![shanefaux-framework stars](https://img.shields.io/github/stars/Jayfraggs/shanefaux-framework?style=flat-square&labelColor=30363D&color=3DDC97) ![shanefaux-framework watchers](https://img.shields.io/github/watchers/Jayfraggs/shanefaux-framework?style=flat-square&labelColor=30363D&color=3DDC97)
-
-**[Moises-without-the-noises](https://github.com/Jayfraggs/Moises-without-the-noises)** — Splits songs into vocals, drums, bass, and instruments so musicians can loop and practice.  
-`Python · Demucs · Whisper · FastAPI` · unreleased  
-4/6-stem separation (`htdemucs`), lyric transcription, Web Audio/Electron UI; 14 test files (299 test functions).  
-![Moises-without-the-noises stars](https://img.shields.io/github/stars/Jayfraggs/Moises-without-the-noises?style=flat-square&labelColor=30363D&color=3DDC97) ![Moises-without-the-noises watchers](https://img.shields.io/github/watchers/Jayfraggs/Moises-without-the-noises?style=flat-square&labelColor=30363D&color=3DDC97)
-
-**[stepsolver](https://github.com/Jayfraggs/stepsolver)** — Solves algebra and calculus expressions with checked step-by-step explanations and graphs.  
-`Python 3.12–3.14 · SymPy · Poetry · mypy` · `0.2.0`  
-8 CLI subcommands and 79 test files (622 test functions).  
-![stepsolver stars](https://img.shields.io/github/stars/Jayfraggs/stepsolver?style=flat-square&labelColor=30363D&color=3DDC97) ![stepsolver watchers](https://img.shields.io/github/watchers/Jayfraggs/stepsolver?style=flat-square&labelColor=30363D&color=3DDC97)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img alt="Section divider" src="assets/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-caliper-dark.svg">
+  <img alt="caliper — Helps AI coding agents profile, benchmark, and speed up slow code with real measurements." src="assets/card-caliper-light.svg" width="100%">
+</picture>
+<p>
+  <a href="https://github.com/Jayfraggs/caliper"><strong>Open caliper ↗</strong></a> &nbsp;
+  <img alt="caliper stars" src="https://img.shields.io/github/stars/Jayfraggs/caliper?style=flat-square&labelColor=161B22&color=3DDC97">
+  <img alt="caliper watchers" src="https://img.shields.io/github/watchers/Jayfraggs/caliper?style=flat-square&labelColor=161B22&color=3DDC97">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-obsidian-mcp-dark.svg">
+  <img alt="obsidian-mcp — Lets Claude and other LLM apps read, search, and manage Obsidian notes and Kanban boards." src="assets/card-obsidian-mcp-light.svg" width="100%">
+</picture>
+<p>
+  <a href="https://github.com/Jayfraggs/obsidian-mcp"><strong>Open obsidian-mcp ↗</strong></a> &nbsp;
+  <img alt="obsidian-mcp stars" src="https://img.shields.io/github/stars/Jayfraggs/obsidian-mcp?style=flat-square&labelColor=161B22&color=BC8CFF">
+  <img alt="obsidian-mcp watchers" src="https://img.shields.io/github/watchers/Jayfraggs/obsidian-mcp?style=flat-square&labelColor=161B22&color=BC8CFF">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-obsidian-link-exploder-main-dark.svg">
+  <img alt="obsidian-link-exploder-main — Turns an Obsidian note's links into a visual canvas with folder groups, filters, and layouts." src="assets/card-obsidian-link-exploder-main-light.svg" width="100%">
+</picture>
+<p>
+  <a href="https://github.com/Jayfraggs/obsidian-link-exploder-main"><strong>Open obsidian-link-exploder-main ↗</strong></a> · extends <a href="https://github.com/benhughes/obsidian-link-exploder">benhughes/obsidian-link-exploder</a> (Ben Hughes) &nbsp;
+  <img alt="obsidian-link-exploder-main stars" src="https://img.shields.io/github/stars/Jayfraggs/obsidian-link-exploder-main?style=flat-square&labelColor=161B22&color=8C9EFF">
+  <img alt="obsidian-link-exploder-main watchers" src="https://img.shields.io/github/watchers/Jayfraggs/obsidian-link-exploder-main?style=flat-square&labelColor=161B22&color=8C9EFF">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-md2site-dark.svg">
+  <img alt="md2site — Turns a folder of Markdown files into an offline-ready docs website and catches broken links." src="assets/card-md2site-light.svg" width="100%">
+</picture>
+<p>
+  <a href="https://github.com/Jayfraggs/md2site"><strong>Open md2site ↗</strong></a> · <a href="https://jayfraggs.github.io/md2site/">Live docs ↗</a> &nbsp;
+  <img alt="md2site stars" src="https://img.shields.io/github/stars/Jayfraggs/md2site?style=flat-square&labelColor=161B22&color=58A6FF">
+  <img alt="md2site watchers" src="https://img.shields.io/github/watchers/Jayfraggs/md2site?style=flat-square&labelColor=161B22&color=58A6FF">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-shanefaux-framework-dark.svg">
+  <img alt="shanefaux-framework — Fact-checks viral photo and video claims using geometry, physics, forensics, and vision ML." src="assets/card-shanefaux-framework-light.svg" width="100%">
+</picture>
+<p>
+  <a href="https://github.com/Jayfraggs/shanefaux-framework"><strong>Open shanefaux-framework ↗</strong></a> &nbsp;
+  <img alt="shanefaux-framework stars" src="https://img.shields.io/github/stars/Jayfraggs/shanefaux-framework?style=flat-square&labelColor=161B22&color=FF7B72">
+  <img alt="shanefaux-framework watchers" src="https://img.shields.io/github/watchers/Jayfraggs/shanefaux-framework?style=flat-square&labelColor=161B22&color=FF7B72">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-Moises-without-the-noises-dark.svg">
+  <img alt="Moises-without-the-noises — Splits songs into vocals, drums, bass, and instruments so musicians can loop and practice." src="assets/card-Moises-without-the-noises-light.svg" width="100%">
+</picture>
+<p>
+  <a href="https://github.com/Jayfraggs/Moises-without-the-noises"><strong>Open Moises-without-the-noises ↗</strong></a> &nbsp;
+  <img alt="Moises-without-the-noises stars" src="https://img.shields.io/github/stars/Jayfraggs/Moises-without-the-noises?style=flat-square&labelColor=161B22&color=E3B341">
+  <img alt="Moises-without-the-noises watchers" src="https://img.shields.io/github/watchers/Jayfraggs/Moises-without-the-noises?style=flat-square&labelColor=161B22&color=E3B341">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-stepsolver-dark.svg">
+  <img alt="stepsolver — Solves algebra and calculus expressions with checked step-by-step explanations and graphs." src="assets/card-stepsolver-light.svg" width="100%">
+</picture>
+<p>
+  <a href="https://github.com/Jayfraggs/stepsolver"><strong>Open stepsolver ↗</strong></a> &nbsp;
+  <img alt="stepsolver stars" src="https://img.shields.io/github/stars/Jayfraggs/stepsolver?style=flat-square&labelColor=161B22&color=39C5CF">
+  <img alt="stepsolver watchers" src="https://img.shields.io/github/watchers/Jayfraggs/stepsolver?style=flat-square&labelColor=161B22&color=39C5CF">
+</p>
+
+<a id="tech-stack"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-stack-dark.svg">
+  <img alt="02 Tech Stack — Languages, frameworks, ML models, and automation tools" src="assets/sec-stack-light.svg" width="100%">
 </picture>
 
-## Open-source catalog
+<p><strong>Languages</strong></p>
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=4EAA25">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=663399">
+</p>
+
+<p><strong>AI, Agents &amp; Applied ML</strong></p>
+<p>
+  <img alt="Model Context Protocol" src="https://img.shields.io/badge/MCP-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=FFFFFF">
+  <img alt="Claude and Anthropic" src="https://img.shields.io/badge/Claude%20%2F%20Anthropic-161B22?style=for-the-badge&logo=anthropic&logoColor=D97757">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C">
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E">
+  <img alt="Meta Demucs" src="https://img.shields.io/badge/Demucs%20(Meta)-161B22?style=for-the-badge&logo=meta&logoColor=0467DF">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-161B22?style=for-the-badge&logo=opencv&logoColor=5C3EE8">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=4DABCF">
+  <img alt="SymPy" src="https://img.shields.io/badge/SymPy-161B22?style=for-the-badge&logo=sympy&logoColor=78C257">
+  <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-161B22?style=for-the-badge&logo=ffmpeg&logoColor=007808">
+  <img alt="Google Colab GPU" src="https://img.shields.io/badge/Colab%20GPU-161B22?style=for-the-badge&logo=googlecolab&logoColor=F9AB00">
+</p>
+
+<p><strong>Frameworks, Desktop &amp; Developer Tooling</strong></p>
+<p>
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688">
+  <img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-161B22?style=for-the-badge&logo=pydantic&logoColor=E92063">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E">
+  <img alt="Electron" src="https://img.shields.io/badge/Electron-161B22?style=for-the-badge&logo=electron&logoColor=47848F">
+  <img alt="Obsidian API" src="https://img.shields.io/badge/Obsidian%20API-161B22?style=for-the-badge&logo=obsidian&logoColor=7C3AED">
+  <img alt="Jinja2" src="https://img.shields.io/badge/Jinja2-161B22?style=for-the-badge&logo=jinja&logoColor=B41717">
+  <img alt="Markdown" src="https://img.shields.io/badge/Markdown-161B22?style=for-the-badge&logo=markdown&logoColor=FFFFFF">
+  <img alt="Rollup" src="https://img.shields.io/badge/Rollup-161B22?style=for-the-badge&logo=rollupdotjs&logoColor=EC4A3F">
+  <img alt="Jest" src="https://img.shields.io/badge/Jest-161B22?style=for-the-badge&logo=jest&logoColor=C21325">
+  <img alt="pytest" src="https://img.shields.io/badge/pytest-161B22?style=for-the-badge&logo=pytest&logoColor=0A9EDC">
+  <img alt="Ruff" src="https://img.shields.io/badge/Ruff-161B22?style=for-the-badge&logo=ruff&logoColor=D7FF64">
+  <img alt="Poetry" src="https://img.shields.io/badge/Poetry-161B22?style=for-the-badge&logo=poetry&logoColor=60A5FA">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED">
+  <img alt="Git" src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624">
+</p>
+
+<a id="open-source-catalog"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-catalog-dark.svg">
+  <img alt="03 Open-Source Catalog — Auto-synced repository count, stats, and recent updates" src="assets/sec-catalog-light.svg" width="100%">
+</picture>
 
 <!-- STATS:START -->
 10 open-source repositories · ★ 12 · watchers 3 · last updated 2026-12-28 11:16 UTC  
@@ -82,12 +179,12 @@ Top languages: Python (6), TypeScript (2), JavaScript (1)
 </details>
 <!-- CATALOG:END -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img alt="Section divider" src="assets/divider-light.svg" width="100%">
-</picture>
+<a id="activity-metrics"></a>
 
-## Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-activity-dark.svg">
+  <img alt="04 Activity & Metrics — Contribution snake, language breakdown, and public feed" src="assets/sec-activity-light.svg" width="100%">
+</picture>
 
 <!-- SNAKE:START -->
 <picture>
@@ -100,6 +197,8 @@ Top languages: Python (6), TypeScript (2), JavaScript (1)
 <img alt="GitHub repository and language metrics for Jayfraggs" src="https://raw.githubusercontent.com/Jayfraggs/Jayfraggs/output/metrics.svg" width="100%">
 <!-- METRICS:END -->
 
+<p><strong>Recent public events</strong></p>
+
 <!-- ACTIVITY:START -->
 - 2026-12-27 · pushed to [shanefaux-framework](https://github.com/Jayfraggs/shanefaux-framework)
 - 2026-12-26 · pushed to [caliper](https://github.com/Jayfraggs/caliper)
@@ -111,15 +210,24 @@ Top languages: Python (6), TypeScript (2), JavaScript (1)
 *Updated 2026-12-28 11:17 UTC. GitHub's public events feed can lag by hours.*
 <!-- ACTIVITY:END -->
 
-## Stack
+<a id="connect"></a>
 
-- **Languages:** Python, TypeScript, JavaScript
-- **Agent & dev tooling:** FastMCP, CLI design, pytest, GitHub Actions, Jinja2, markdown-it-py
-- **Applied ML & media:** PyTorch / Hugging Face vision models (SAM 2.1, Depth Anything), Demucs, Whisper, OpenCV, librosa
-- **Backend & desktop:** FastAPI, Web Audio API, Electron, Obsidian Plugin API, SymPy
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-connect-dark.svg">
+  <img alt="05 Connect — Open to internships and open-source collaboration" src="assets/sec-connect-light.svg" width="100%">
+</picture>
 
-## Contact
+<p align="center">
+  <strong>Open to internships (remote, hybrid or onsite) and to open-source collaboration.</strong>
+</p>
 
-- Email: [olabodefolajimi@gmail.com](mailto:olabodefolajimi@gmail.com)
-- LinkedIn: [linkedin.com/in/folajimi-olabode-8145a8444](https://www.linkedin.com/in/folajimi-olabode-8145a8444)
-- X: [@FolajimiOl96741](https://x.com/FolajimiOl96741)
+<p align="center">
+  <a href="mailto:olabodefolajimi@gmail.com"><img alt="Email Folajimi Olabode" src="https://img.shields.io/badge/Email-olabodefolajimi%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0D1117"></a>
+  <a href="https://www.linkedin.com/in/folajimi-olabode-8145a8444"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Folajimi%20Olabode-0A66C2?style=for-the-badge&labelColor=0D1117"></a>
+  <a href="https://x.com/FolajimiOl96741"><img alt="X profile" src="https://img.shields.io/badge/X-%40FolajimiOl96741-161B22?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=0D1117"></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img alt="Measured, tested, shipped — Jayfraggs (Folajimi Olabode)" src="assets/footer-light.svg" width="100%">
+</picture>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="FEATURED PROJECTS — Selected tools, MCP servers, and applied-ML builds">
+  <title>FEATURED PROJECTS</title>
+  <defs>
+    <linearGradient id="sb-projects-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="rule-projects-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3DDC97" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#30363D" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="63" rx="10" fill="url(#sb-projects-dark)" stroke="#21262D" stroke-width="1"/>
+  <rect x="0" y="14" width="4" height="36" rx="2" fill="#3DDC97"/>
+  <g transform="translate(22, 20)" aria-hidden="true">
+    <rect x="2" y="4" width="20" height="16" rx="3" fill="none" stroke="#3DDC97" stroke-width="1.8"/><path d="M6.5 9.5L10 12l-3.5 2.5M12 15h5" fill="none" stroke="#3DDC97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="60" y="38" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:13px;font-weight:700;fill:#3DDC97;letter-spacing:0.06em;">01 //</text>
+  <text x="114" y="39" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:21px;font-weight:700;fill:#E6EDF3;letter-spacing:0.04em;">FEATURED PROJECTS</text>
+  <text x="1174" y="38" text-anchor="end" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:14px;fill:#8B949E;">Selected tools, MCP servers, and applied-ML builds</text>
+  <line x1="22" y1="54" x2="1178" y2="54" stroke="url(#rule-projects-dark)" stroke-width="1.2"/>
+</svg>

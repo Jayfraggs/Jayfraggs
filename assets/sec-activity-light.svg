@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="ACTIVITY &amp; METRICS — Contribution snake, language breakdown, and public feed">
+  <title>ACTIVITY &amp; METRICS</title>
+  <defs>
+    <linearGradient id="sb-activity-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F6F8FA"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="rule-activity-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B7A52" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#D0D7DE" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#D0D7DE" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="63" rx="10" fill="url(#sb-activity-light)" stroke="#E1E6EC" stroke-width="1"/>
+  <rect x="0" y="14" width="4" height="36" rx="2" fill="#0B7A52"/>
+  <g transform="translate(22, 20)" aria-hidden="true">
+    <path d="M2 12h4l2.5-6 4 12 2.5-6h7" fill="none" stroke="#0B7A52" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="60" y="38" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:13px;font-weight:700;fill:#0B7A52;letter-spacing:0.06em;">04 //</text>
+  <text x="114" y="39" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:21px;font-weight:700;fill:#1F2328;letter-spacing:0.04em;">ACTIVITY &amp; METRICS</text>
+  <text x="1174" y="38" text-anchor="end" style="font-family:-apple-system, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;font-size:14px;fill:#59636E;">Contribution snake, language breakdown, and public feed</text>
+  <line x1="22" y1="54" x2="1178" y2="54" stroke="url(#rule-activity-light)" stroke-width="1.2"/>
+</svg>
