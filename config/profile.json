@@ -1,0 +1,43 @@
+{
+  "owner": "Jayfraggs",
+  "profile_repo": "Jayfraggs",
+  "display_name": "Jayfraggs",
+  "formal_name": "Folajimi Olabode",
+  "graduation": "Class of 2029",
+  "availability": "Open to internships (remote, hybrid or onsite) and to open-source collaboration.",
+  "contacts": {
+    "email": "olabodefolajimi@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/folajimi-olabode-8145a8444",
+    "x": "https://x.com/FolajimiOl96741",
+    "x_handle": "FolajimiOl96741"
+  },
+  "featured_repos": [
+    "caliper",
+    "obsidian-mcp",
+    "obsidian-link-exploder-main",
+    "md2site",
+    "shanefaux-framework",
+    "Moises-without-the-noises",
+    "stepsolver"
+  ],
+  "extended_forks": [],
+  "exclude_archived": true,
+  "design_tokens": {
+    "dark": {
+      "bg": "#0D1117",
+      "surface": "#161B22",
+      "border": "#30363D",
+      "text": "#E6EDF3",
+      "muted": "#8B949E",
+      "accent": "#3DDC97"
+    },
+    "light": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F8FA",
+      "border": "#D0D7DE",
+      "text": "#1F2328",
+      "muted": "#59636E",
+      "accent": "#0B7A52"
+    }
+  }
+}

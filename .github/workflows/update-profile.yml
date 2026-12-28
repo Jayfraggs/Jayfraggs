@@ -1,0 +1,65 @@
+name: Update profile catalog and activity
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "config/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: output-publish
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests
+
+      - name: Validate assets and README
+        run: |
+          python scripts/check_assets.py assets
+          python scripts/check_readme.py README.md
+
+      - name: Refresh catalog and recent activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m scripts.update_catalog
+          python -m scripts.update_activity
+
+      - name: Validate generated SVGs and README
+        run: |
+          python scripts/check_assets.py build
+          python scripts/check_readme.py README.md
+
+      - name: Commit README and seen-repos if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/seen-repos.json
+          if git diff --cached --quiet; then
+            echo "No README or seen-repos changes to commit."
+          else
+            git commit -m "chore(profile): refresh catalog"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi
+
+      - name: Publish stats SVGs to output branch
+        run: bash scripts/publish_output.sh build "chore(output): refresh stats SVGs"
