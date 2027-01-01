@@ -11,7 +11,7 @@
   <!-- Header -->
   <text x="28" y="38" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:15px;font-weight:700;letter-spacing:0.06em;fill:#3DDC97;">METRICS //</text>
   <text x="142" y="38" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:16px;font-weight:700;fill:#E6EDF3;">Public Telemetry</text>
-  <text x="612" y="38" text-anchor="end" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:12.5px;fill:#8B949E;">2026-12-31 11:36 UTC</text>
+  <text x="612" y="38" text-anchor="end" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace;font-size:12.5px;fill:#8B949E;">2027-01-01 11:52 UTC</text>
   <line x1="28" y1="52" x2="612" y2="52" stroke="#30363D" stroke-width="1" stroke-opacity="0.7"/>
 
   <!-- 4-column KPI row -->
